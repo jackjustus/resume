@@ -27,10 +27,10 @@
 #let ride-club(ui: true) = [
   #entry([President & Electrical Lead, Terrier Ride Engineering Club,], org: [Boston University], date: [Sep 2024 – Present])
   - Led a 20-person team across mechanical, electrical, and design subteams to build a functional model theme park ride, placing 5th of 23 as a first-year team at the Ride Engineering Competition
-  - Deployed a *Python* pipeline which validated an *ASTM F3598* compliant risk assessment and renders it to a formatted PDF; deployed as a Slack bot for teamates to use & publish on demand.
+  - Deployed a Python pipeline which validated an ASTM F3598 compliant risk assessment and renders it to a formatted PDF; deployed as a Slack bot for teamates to use & publish on demand.
   - Designed and implemented a Raspberry Pi ride control system with a state machine and event-driven architecture, integrating a UART PID motor controller for precise motion control and embedded safety logic.
   #if ui [- Developed a Flask-based UI displayed on a touchscreen, enabling drivers to monitor system faults in real time.]
-  - Designed the ride’s electrical system in *KiCad*, including a redundant hard-wired E-Stop, with schematics for power distribution, wiring, and controller interfaces used in design reviews and troubleshooting
+  - Designed the ride’s electrical system in KiCad, including a redundant hard-wired E-Stop, with schematics for power distribution, wiring, and controller interfaces used in design reviews and troubleshooting
 ]
 
 #let trec-virtcommisioningvariant() = [
