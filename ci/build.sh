@@ -17,7 +17,7 @@ done
 tmp=$(mktemp -d)
 trap 'rm -rf "$tmp"' EXIT
 
-for pair in embedded:Embedded swe:SWE entertainment:Entertainment; do
+for pair in embedded:Embedded swe:SWE entertainment:Entertainment firmware:Firmware; do
   v=${pair%%:*}
   name="Jack_Justus_${pair#*:}_Resume"
   typst compile --input version="$v" resume.typ "$out/$name.pdf"

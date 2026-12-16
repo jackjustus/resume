@@ -15,6 +15,22 @@
   #shine
 ]
 
+#let firmware-skills = (
+  Embedded: [C/C++, ARM Cortex-M (STM32CubeMX/HAL), AVR (Arduino), ESP32, Raspberry Pi, I2C/SPI/UART/CAN],
+  Hardware: [KiCad PCB Design, Schematic Capture, Soldering, Diagnostics, LTSpice, Verilog],
+  Software: [Python, Go, Kotlin/Java, Git/GitHub, CI/CD, GoogleTest, Linux],
+)
+
+// Firmware-focused: safety controller, PCBs, and bare-metal C up front.
+#let firmware(skills: firmware-skills) = resume(skills: skills)[
+  #section[Relevant Experience]
+  #trec-firmware()
+  #digits-short
+  #section[Projects]
+  #stm32-sensor
+  #c-systems
+]
+
 #let swe-skills = (
   Computer: [C/C++, Kotlin/Java, Python, React, SQL/PostgreSQL, Git/GitHub, CI/CD, Networks, Unix/Linux, Verilog],
   Hardware: [Raspberry Pi/Arduino/STM32, I2C/SPI/UART/CAN, PCB Design (KiCad), Embedded Systems, Soldering],
